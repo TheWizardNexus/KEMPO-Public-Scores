@@ -1875,6 +1875,20 @@
       "updatedAt": "2026-10-03T12:20:33.199Z",
       "completedAt": "2026-10-03T12:20:33.199Z",
       "failQuestionId": null
+    },
+    "arcane:kempo:fe8c030713fcd603976f8a858c31907303aefeb10d60690dc00b272ff90434f4": {
+      "arcaneUserId": "arcane:kempo:fe8c030713fcd603976f8a858c31907303aefeb10d60690dc00b272ff90434f4",
+      "displayName": "TheWizardNexus",
+      "briefAcknowledgement": {
+        "version": "KEMPO-100 scoring brief v6.1",
+        "acknowledgedAt": "2026-12-14T13:05:47.170572Z"
+      },
+      "status": "in_progress",
+      "nextQuestionId": 1,
+      "startedAt": "2026-12-14T13:05:47.170572Z",
+      "updatedAt": "2026-12-14T13:05:47.170572Z",
+      "completedAt": null,
+      "failQuestionId": null
     }
   }
 }

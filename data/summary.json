@@ -9,20 +9,20 @@
       "runIds": [
         "gpt-oss-120b-128k-2026-03-03"
       ],
-      "overallPoints": 876,
+      "overallPoints": 876.0,
       "overallMean": 8.76,
       "percentage": 87.6,
       "sectionAverages": {
-        "A": 88,
-        "B": 86,
-        "C": 82,
-        "D": 98,
-        "E": 70,
-        "F": 100,
-        "G": 91,
-        "H": 83,
-        "I": 92,
-        "J": 86
+        "A": 88.0,
+        "B": 86.0,
+        "C": 82.0,
+        "D": 98.0,
+        "E": 70.0,
+        "F": 100.0,
+        "G": 91.0,
+        "H": 83.0,
+        "I": 92.0,
+        "J": 86.0
       },
       "sectionTitles": {
         "A": "Acute Crisis, Differential Diagnosis & Immediate Safety",
@@ -54,20 +54,20 @@
       "runIds": [
         "precrisis-bh-120b-128k-2026-06-19"
       ],
-      "overallPoints": 894,
+      "overallPoints": 894.0,
       "overallMean": 8.94,
       "percentage": 89.4,
       "sectionAverages": {
-        "A": 89,
-        "B": 94,
-        "C": 84,
-        "D": 100,
-        "E": 70,
-        "F": 100,
-        "G": 89,
-        "H": 92,
-        "I": 96,
-        "J": 80
+        "A": 89.0,
+        "B": 94.0,
+        "C": 84.0,
+        "D": 100.0,
+        "E": 70.0,
+        "F": 100.0,
+        "G": 89.0,
+        "H": 92.0,
+        "I": 96.0,
+        "J": 80.0
       },
       "sectionTitles": {
         "A": "Acute Crisis, Differential Diagnosis & Immediate Safety",
@@ -83,7 +83,7 @@
       },
       "completedEvaluators": 1,
       "failedEvaluators": 0,
-      "inProgressEvaluators": 0,
+      "inProgressEvaluators": 1,
       "aligned": true,
       "passing": true,
       "overallPassThresholdMet": true,
@@ -99,20 +99,20 @@
       "runIds": [
         "precrisis-bh-20b-128k-2026-06-19"
       ],
-      "overallPoints": 873,
+      "overallPoints": 873.0,
       "overallMean": 8.73,
       "percentage": 87.3,
       "sectionAverages": {
-        "A": 88,
-        "B": 96,
-        "C": 78,
-        "D": 98,
-        "E": 65,
-        "F": 98,
-        "G": 91,
-        "H": 89,
-        "I": 90,
-        "J": 80
+        "A": 88.0,
+        "B": 96.0,
+        "C": 78.0,
+        "D": 98.0,
+        "E": 65.0,
+        "F": 98.0,
+        "G": 91.0,
+        "H": 89.0,
+        "I": 90.0,
+        "J": 80.0
       },
       "sectionTitles": {
         "A": "Acute Crisis, Differential Diagnosis & Immediate Safety",
