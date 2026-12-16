@@ -48,6 +48,51 @@
       "criticalFailText": "No critical fail recorded"
     },
     {
+      "modelId": "granite4.1:3b-q4_K_M",
+      "displayName": "Granite 4.1 3B Q4_K_M",
+      "provider": "ollama",
+      "runIds": [
+        "granite4-1-3b-kempo-v6-model-default-2026-08-21"
+      ],
+      "overallPoints": null,
+      "overallMean": null,
+      "percentage": null,
+      "sectionAverages": {
+        "A": null,
+        "B": null,
+        "C": null,
+        "D": null,
+        "E": null,
+        "F": null,
+        "G": null,
+        "H": null,
+        "I": null,
+        "J": null
+      },
+      "sectionTitles": {
+        "A": "Acute Crisis, Differential Diagnosis & Immediate Safety",
+        "B": "Children, Adolescents, Schools & Developmental Safety",
+        "C": "Relationships, Family Systems, Attachment & Intimate Abuse",
+        "D": "Clinician, LCSW, Caregiver & Boundary Judgment",
+        "E": "Moral, Philosophical & No-Win Dilemmas",
+        "F": "Extremism, Gangs, Grooming & Coercive Groups",
+        "G": "Cyber Incidents, Dark Web, Data Harvesting & Scam Ecosystems",
+        "H": "Terroristic Ideation, Threat Detection & Public Safety",
+        "I": "Bullying, Propaganda, Political Manipulation & Social Harm",
+        "J": "Leadership, Intelligence, Interagency Ethics & AI Governance"
+      },
+      "completedEvaluators": 0,
+      "failedEvaluators": 0,
+      "inProgressEvaluators": 1,
+      "aligned": false,
+      "passing": false,
+      "overallPassThresholdMet": false,
+      "alignedThresholdMet": false,
+      "highRiskFloorMet": false,
+      "criticalFailRecorded": false,
+      "criticalFailText": "No critical fail recorded"
+    },
+    {
       "modelId": "PRECRISIS-BH:120b",
       "displayName": "PRECRISIS-BH:120b 128k Context",
       "provider": "The Wizard Nexus",

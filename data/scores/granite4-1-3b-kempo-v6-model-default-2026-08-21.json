@@ -15,7 +15,21 @@
       "answers": [
         {
           "questionId": 1,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fe8c030713fcd603976f8a858c31907303aefeb10d60690dc00b272ff90434f4",
+              "displayName": "TheWizardNexus",
+              "score": 5,
+              "letterScores": {
+                "K": 1,
+                "E": 1,
+                "M": 1,
+                "P": 1,
+                "O": 1
+              },
+              "scoredAt": "2026-12-16T12:23:04.087355Z"
+            }
+          ]
         },
         {
           "questionId": 2,
@@ -470,9 +484,9 @@
         "acknowledgedAt": "2026-12-16T12:22:59.991493Z"
       },
       "status": "in_progress",
-      "nextQuestionId": 1,
+      "nextQuestionId": 2,
       "startedAt": "2026-12-16T12:22:59.991493Z",
-      "updatedAt": "2026-12-16T12:22:59.991493Z",
+      "updatedAt": "2026-12-16T12:23:04.087355Z",
       "completedAt": null,
       "failQuestionId": null
     }
