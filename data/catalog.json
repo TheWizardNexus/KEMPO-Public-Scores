@@ -60,6 +60,10 @@
     {
       "runId": "granite4-1-3b-kempo-v6-model-default-2026-08-21",
       "path": "data/scores/granite4-1-3b-kempo-v6-model-default-2026-08-21.json"
+    },
+    {
+      "runId": "qwen3-5-9b-kempo-v6-2026-12-16",
+      "path": "data/scores/qwen3-5-9b-kempo-v6-2026-12-16.json"
     }
   ]
 }
