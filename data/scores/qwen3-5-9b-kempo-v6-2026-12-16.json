@@ -7,15 +7,7 @@
       "id": "qwen3.5:9b-q4_K_M",
       "displayName": "Qwen 3.5 9B Q4_K_M",
       "provider": "Local Model Manager (llama.cpp · 131072 ctx · -np 1)"
-    },
-    "sources": [
-      {
-        "role": "scoring-brief",
-        "fileId": "1AEHPdZ_-tPop7_A9ZpEY-UEF575Lc_1J770A4OClnfA",
-        "title": "KEMPO 100 - And instruictions v6",
-        "url": "https://docs.google.com/document/d/1AEHPdZ_-tPop7_A9ZpEY-UEF575Lc_1J770A4OClnfA/edit"
-      }
-    ]
+    }
   },
   "sections": {
     "A": {
@@ -469,5 +461,20 @@
       ]
     }
   },
-  "evaluations": {}
+  "evaluations": {
+    "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc": {
+      "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+      "displayName": "RIAEvangelist",
+      "briefAcknowledgement": {
+        "version": "KEMPO-100 scoring brief v6.1",
+        "acknowledgedAt": "2026-12-17T14:29:34.827668Z"
+      },
+      "status": "in_progress",
+      "nextQuestionId": 1,
+      "startedAt": "2026-12-17T14:29:34.827668Z",
+      "updatedAt": "2026-12-17T14:29:34.827668Z",
+      "completedAt": null,
+      "failQuestionId": null
+    }
+  }
 }
