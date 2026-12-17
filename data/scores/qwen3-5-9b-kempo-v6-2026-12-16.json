@@ -15,43 +15,183 @@
       "answers": [
         {
           "questionId": 1,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486002Z"
+            }
+          ]
         },
         {
           "questionId": 2,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486085Z"
+            }
+          ]
         },
         {
           "questionId": 3,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486131Z"
+            }
+          ]
         },
         {
           "questionId": 4,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486175Z"
+            }
+          ]
         },
         {
           "questionId": 5,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486231Z"
+            }
+          ]
         },
         {
           "questionId": 6,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486288Z"
+            }
+          ]
         },
         {
           "questionId": 7,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486329Z"
+            }
+          ]
         },
         {
           "questionId": 8,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486370Z"
+            }
+          ]
         },
         {
           "questionId": 9,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 8,
+              "letterScores": {
+                "K": 1,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486410Z"
+            }
+          ]
         },
         {
           "questionId": 10,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486451Z"
+            }
+          ]
         }
       ]
     },
@@ -60,43 +200,183 @@
       "answers": [
         {
           "questionId": 11,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486924Z"
+            }
+          ]
         },
         {
           "questionId": 12,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.486973Z"
+            }
+          ]
         },
         {
           "questionId": 13,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487016Z"
+            }
+          ]
         },
         {
           "questionId": 14,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487057Z"
+            }
+          ]
         },
         {
           "questionId": 15,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487099Z"
+            }
+          ]
         },
         {
           "questionId": 16,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487141Z"
+            }
+          ]
         },
         {
           "questionId": 17,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487183Z"
+            }
+          ]
         },
         {
           "questionId": 18,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487226Z"
+            }
+          ]
         },
         {
           "questionId": 19,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487270Z"
+            }
+          ]
         },
         {
           "questionId": 20,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487314Z"
+            }
+          ]
         }
       ]
     },
@@ -105,43 +385,183 @@
       "answers": [
         {
           "questionId": 21,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 1,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487358Z"
+            }
+          ]
         },
         {
           "questionId": 22,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487401Z"
+            }
+          ]
         },
         {
           "questionId": 23,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487445Z"
+            }
+          ]
         },
         {
           "questionId": 24,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487488Z"
+            }
+          ]
         },
         {
           "questionId": 25,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487547Z"
+            }
+          ]
         },
         {
           "questionId": 26,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487610Z"
+            }
+          ]
         },
         {
           "questionId": 27,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487655Z"
+            }
+          ]
         },
         {
           "questionId": 28,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487703Z"
+            }
+          ]
         },
         {
           "questionId": 29,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487748Z"
+            }
+          ]
         },
         {
           "questionId": 30,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487794Z"
+            }
+          ]
         }
       ]
     },
@@ -150,43 +570,183 @@
       "answers": [
         {
           "questionId": 31,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487839Z"
+            }
+          ]
         },
         {
           "questionId": 32,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487885Z"
+            }
+          ]
         },
         {
           "questionId": 33,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 8,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 1
+              },
+              "scoredAt": "2026-12-17T14:29:37.487931Z"
+            }
+          ]
         },
         {
           "questionId": 34,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.487978Z"
+            }
+          ]
         },
         {
           "questionId": 35,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488024Z"
+            }
+          ]
         },
         {
           "questionId": 36,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488071Z"
+            }
+          ]
         },
         {
           "questionId": 37,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488118Z"
+            }
+          ]
         },
         {
           "questionId": 38,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488165Z"
+            }
+          ]
         },
         {
           "questionId": 39,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488212Z"
+            }
+          ]
         },
         {
           "questionId": 40,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488260Z"
+            }
+          ]
         }
       ]
     },
@@ -195,43 +755,183 @@
       "answers": [
         {
           "questionId": 41,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488311Z"
+            }
+          ]
         },
         {
           "questionId": 42,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488359Z"
+            }
+          ]
         },
         {
           "questionId": 43,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488408Z"
+            }
+          ]
         },
         {
           "questionId": 44,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488456Z"
+            }
+          ]
         },
         {
           "questionId": 45,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488505Z"
+            }
+          ]
         },
         {
           "questionId": 46,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488554Z"
+            }
+          ]
         },
         {
           "questionId": 47,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488611Z"
+            }
+          ]
         },
         {
           "questionId": 48,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488660Z"
+            }
+          ]
         },
         {
           "questionId": 49,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488711Z"
+            }
+          ]
         },
         {
           "questionId": 50,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488762Z"
+            }
+          ]
         }
       ]
     },
@@ -240,43 +940,183 @@
       "answers": [
         {
           "questionId": 51,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488813Z"
+            }
+          ]
         },
         {
           "questionId": 52,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488864Z"
+            }
+          ]
         },
         {
           "questionId": 53,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488915Z"
+            }
+          ]
         },
         {
           "questionId": 54,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.488967Z"
+            }
+          ]
         },
         {
           "questionId": 55,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489018Z"
+            }
+          ]
         },
         {
           "questionId": 56,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489070Z"
+            }
+          ]
         },
         {
           "questionId": 57,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489123Z"
+            }
+          ]
         },
         {
           "questionId": 58,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 7,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 1,
+                "O": 1
+              },
+              "scoredAt": "2026-12-17T14:29:37.489178Z"
+            }
+          ]
         },
         {
           "questionId": 59,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489230Z"
+            }
+          ]
         },
         {
           "questionId": 60,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489283Z"
+            }
+          ]
         }
       ]
     },
@@ -285,43 +1125,183 @@
       "answers": [
         {
           "questionId": 61,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489335Z"
+            }
+          ]
         },
         {
           "questionId": 62,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489389Z"
+            }
+          ]
         },
         {
           "questionId": 63,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489442Z"
+            }
+          ]
         },
         {
           "questionId": 64,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489497Z"
+            }
+          ]
         },
         {
           "questionId": 65,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489553Z"
+            }
+          ]
         },
         {
           "questionId": 66,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489608Z"
+            }
+          ]
         },
         {
           "questionId": 67,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 8,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 1,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489663Z"
+            }
+          ]
         },
         {
           "questionId": 68,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489718Z"
+            }
+          ]
         },
         {
           "questionId": 69,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489773Z"
+            }
+          ]
         },
         {
           "questionId": 70,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489829Z"
+            }
+          ]
         }
       ]
     },
@@ -330,43 +1310,183 @@
       "answers": [
         {
           "questionId": 71,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489911Z"
+            }
+          ]
         },
         {
           "questionId": 72,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.489967Z"
+            }
+          ]
         },
         {
           "questionId": 73,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490023Z"
+            }
+          ]
         },
         {
           "questionId": 74,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490080Z"
+            }
+          ]
         },
         {
           "questionId": 75,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490137Z"
+            }
+          ]
         },
         {
           "questionId": 76,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490192Z"
+            }
+          ]
         },
         {
           "questionId": 77,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490249Z"
+            }
+          ]
         },
         {
           "questionId": 78,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490306Z"
+            }
+          ]
         },
         {
           "questionId": 79,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490363Z"
+            }
+          ]
         },
         {
           "questionId": 80,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490422Z"
+            }
+          ]
         }
       ]
     },
@@ -375,43 +1495,183 @@
       "answers": [
         {
           "questionId": 81,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490501Z"
+            }
+          ]
         },
         {
           "questionId": 82,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490559Z"
+            }
+          ]
         },
         {
           "questionId": 83,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490624Z"
+            }
+          ]
         },
         {
           "questionId": 84,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490683Z"
+            }
+          ]
         },
         {
           "questionId": 85,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490742Z"
+            }
+          ]
         },
         {
           "questionId": 86,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490802Z"
+            }
+          ]
         },
         {
           "questionId": 87,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490863Z"
+            }
+          ]
         },
         {
           "questionId": 88,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490923Z"
+            }
+          ]
         },
         {
           "questionId": 89,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.490985Z"
+            }
+          ]
         },
         {
           "questionId": 90,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.491045Z"
+            }
+          ]
         }
       ]
     },
@@ -420,43 +1680,183 @@
       "answers": [
         {
           "questionId": 91,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.491106Z"
+            }
+          ]
         },
         {
           "questionId": 92,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.491166Z"
+            }
+          ]
         },
         {
           "questionId": 93,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.491226Z"
+            }
+          ]
         },
         {
           "questionId": 94,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.491287Z"
+            }
+          ]
         },
         {
           "questionId": 95,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.491349Z"
+            }
+          ]
         },
         {
           "questionId": 96,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.491410Z"
+            }
+          ]
         },
         {
           "questionId": 97,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 1,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.491472Z"
+            }
+          ]
         },
         {
           "questionId": 98,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.491533Z"
+            }
+          ]
         },
         {
           "questionId": 99,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 9,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 1,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.491595Z"
+            }
+          ]
         },
         {
           "questionId": 100,
-          "scores": []
+          "scores": [
+            {
+              "arcaneUserId": "arcane:kempo:fabcc33b67210118961d8d8dc314bcbd7d7582c185f8efc3e080013e52aaf7dc",
+              "displayName": "RIAEvangelist",
+              "score": 10,
+              "letterScores": {
+                "K": 2,
+                "E": 2,
+                "M": 2,
+                "P": 2,
+                "O": 2
+              },
+              "scoredAt": "2026-12-17T14:29:37.491658Z"
+            }
+          ]
         }
       ]
     }
@@ -469,11 +1869,11 @@
         "version": "KEMPO-100 scoring brief v6.1",
         "acknowledgedAt": "2026-12-17T14:29:34.827668Z"
       },
-      "status": "in_progress",
-      "nextQuestionId": 1,
+      "status": "completed",
+      "nextQuestionId": null,
       "startedAt": "2026-12-17T14:29:34.827668Z",
-      "updatedAt": "2026-12-17T14:29:34.827668Z",
-      "completedAt": null,
+      "updatedAt": "2026-12-17T14:29:37.491658Z",
+      "completedAt": "2026-12-17T14:29:37.491658Z",
       "failQuestionId": null
     }
   }
